@@ -1,0 +1,123 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    margin: 0;
+    text-align: center;
+    font-family: "Open Sans", sans-serif;
+}
+
+.hero {
+  background-size: cover;
+  background-position: center;
+  background-image: url("images/torshov.jpg");
+
+  margin: 0;
+  height: 343px;
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;  
+
+}
+
+.hero-title {
+    color: #FFFFFF;
+    background-color: #1D3557;
+    border-radius: 12px;
+
+    font-size: 32px;
+    font-weight: 700;
+    
+    padding: 4px 12px;
+    margin-bottom: 6px;
+}
+
+.hero-description {
+    color: #FFFFFF;
+    background-color: #457B9D;
+    border-radius: 12px;
+
+
+    font-size: 18px;
+    font-weight: 700;
+    
+    padding: 8px 24px;
+    margin-top: 6px;
+
+}
+
+.activities {
+  color: #1D3557;
+  background-color: #F1FAEE;
+  padding: 32px 16px;
+}
+
+.activities-title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.activities-container {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 56px;
+}
+
+.activity-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.activity-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-top: 16px;
+}
+
+.activity-description {
+  font-size: 16px;
+  font-weight: 400;
+  margin-top: 8px;
+}
+
+.guide {
+  color: #1D3557;
+  background-color: #A8DADC;
+  border-radius: 12px;
+  box-shadow: 0px 6px 0 #1D3557;
+
+  padding: 24px 12px;
+  margin: 50px auto;
+
+  width: 400px;
+    
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.guide-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.guide-img {
+  width: 180px;
+  border-radius: 12px;
+}
